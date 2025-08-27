@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title> Form</title>
+</head>
+
+<body>
+  <main>
+    <form action="/action_page.php" method="get">
+      <section>
+        <h1>Registration Form (HTML only)</h1>
+        <fieldset>
+          <legend>Personal Details</legend>
+          <div>
+            <div>
+              <label for="fname">Full Name:</label>
+              <input type="text" id="fname" name="fname">
+            </div>
+
+            <div>
+              <label for="email">Email:</label>
+              <input type="text" id="email" name="email">
+            </div>
+
+            <div>
+              <label for="phone">Phone:</label>
+              <input type="tel" id="phone" name="phone">
+            </div>
+
+            <div>
+              <label for="dob">Date of Birth:</label>
+              <input type="date" id="dob" name="dob" placeholder="YYYY-MM-DD">
+            </div>
+
+            <div>
+              <label for="gender">Gender:</label>
+              <input type="radio" id="gender" name="gender" value="Female">
+              <label for="gender">Female</label>
+
+              <input type="radio" id="gender" name="gender" value="Male">
+              <label for="gender">Male</label>
+
+              <input type="radio" id="gender" name="gender" value="Other">
+              <label for="gender">Other</label><br><br>
+            </div>
+
+            <div>
+              <label for="country">Country:</label>
+              <select id="country" name="country">
+                <option value="--Select--">--Select--</option>
+                <option value="US">US</option>
+                <option value="UK">UK</option>
+                <option value="India">India</option>
+                <option value="France">France</option>
+
+              </select>
+            </div>
+
+            <div>
+              <label for="Short Bio">Short Bio:</label>
+              <textarea row="10" cols="25" placeholder="Write a few lines..."></textarea>
+            </div>
+
+            <div>
+              <input type="checkbox" id="ch" name="ch">
+              <label for="ch">I agree to the terms and conditions</label>
+            </div>
+
+
+            <div>
+              <button type="button">Submit</button>
+
+              <button type="button">Reset</button>
+            </div>
+
+          </div>
+        </fieldset>
+      </section>
+      <section>
+        <h2>Sample Data Table (HTML only) </h2>
+
+        <div>
+          <table border="1" cellspacing="0" cellpadding="7">
+            <caption>Course Enrollment Summary</caption>
+            <tr>
+              <th>#</th>
+              <th>Course</th>
+              <th>Level</th>
+              <th>Duration(weeks)</th>
+              <th>Seats</th>
+            </tr>
+            <tr>
+              <td>1</td>
+              <td>HTML & CSS Basics</td>
+              <td>Beginner</td>
+              <td>4</td>
+              <td>30</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>JavaScriptEssentials</td>
+              <td>Intermediate</td>
+              <td>6</td>
+              <td>25</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>ReactFundamentals</td>
+              <td>Intermediate</td>
+              <td>6</td>
+              <td>20</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Node js API Basic</td>
+              <td>Advanced</td>
+              <td>5</td>
+              <td>15</td>
+            </tr>
+            <tr>
+              <th></th>
+              <th>Total Seats</th>
+              <th></th>
+              <th></th>
+              <th>90</th>
+            </tr>
+
+          </table>
+        </div>
+      </section>
+    </form>
+  </main>
+</body>
+
+</html>
